@@ -4970,6 +4970,7 @@ MonoBehaviour:
   bulletForce: 2000
   bulletExplosion: {fileID: 100006, guid: 10b506478f435cf4ca5bbcf982c59f08, type: 3}
   bulletDmg: 10
+  bulletLifetime: 5
 --- !u!82 &-3647817831563082812
 AudioSource:
   m_ObjectHideFlags: 0

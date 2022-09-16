@@ -27,6 +27,8 @@ public class Items : MonoBehaviour
 
     void Update()
     {
+        if (spawnBoss) Destroy(gameObject);
+
         if (goUp)
         {
             transform.position = transform.position + new Vector3(0, speed * Time.deltaTime, 0);
@@ -53,21 +55,20 @@ public class Items : MonoBehaviour
         if (other.CompareTag("Player"))
         {
             GameObject gemExpl = Instantiate(gemExplosion, transform.position, transform.rotation);
+            GameObject.FindGameObjectWithTag("StageController").GetComponent<StageController>().IncreaseStep();//.SendMessage("IncreaseStep");
 
             if (gameObject.CompareTag("Finish"))
             {
                 Transform[] transformList = gemExpl.GetComponentsInChildren<Transform>();
-                foreach (Transform i in transformList)
-                {
-                    print(i.name);
-                    i.localScale *= 10;
-                }
+                
+                foreach (Transform i in transformList) i.localScale *= 10;
 
                 spawnBoss = true;
 
             }
 
-            Destroy(gameObject);
+            if (!spawnBoss) Destroy(gameObject);
+
         }
     }
 }

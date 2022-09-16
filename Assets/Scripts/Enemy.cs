@@ -6,19 +6,23 @@ public class Enemy : MonoBehaviour
 {
     [SerializeField] private float enemyHP;
     [SerializeField] private GameObject enemyExplosion;
-    private bool toDestroy = false;
-    private float initEnemyHP;
 
-    private void Awake()
-    {
-        initEnemyHP = enemyHP;
-    }
+    private bool toDestroy = false;
 
     private void Update()
     {
-        if (enemyHP <= 0) toDestroy = true;
+        if (enemyHP <= 0)
+        {
+            toDestroy = true;
+        }
+    }
+
+    private void FixedUpdate()
+    {
         if (toDestroy)
         {
+            GameObject.FindGameObjectWithTag("StageController").GetComponent<StageController>().IncreaseStep();//.SendMessage("IncreaseStep");
+            if (gameObject.CompareTag("Finish")) GameObject.FindWithTag("Timer").SendMessage("Finish");
             Instantiate(enemyExplosion, transform.position, transform.rotation);
             Destroy(gameObject);
             toDestroy = false;

@@ -418,7 +418,7 @@ MonoBehaviour:
   tiltSpinForceFwd: 25
   tiltSpinForceSdw: 25
   wantedYRot: 0
-  currentYRot: 70
+  currentYRot: 60
   rotAmount: 4
   rotYVelocity: 0
 --- !u!114 &860593549514852697
@@ -436,6 +436,7 @@ MonoBehaviour:
   gunTransform1: {fileID: 8941838212022202782}
   gunTransform2: {fileID: 5441802376972013033}
   bullet: {fileID: 2397094888153353325, guid: 451f102d26acc24418c48b19acac6369, type: 3}
+  bulletUp: {fileID: 2397094888153353325, guid: 6f2052814c8799141a2c7bfe2757a863, type: 3}
   fireRate: 6
 --- !u!1 &860593550079101345
 GameObject:

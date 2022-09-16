@@ -1,0 +1,505 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ArrayOfTypeDate xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <TypeDate>
+    <guid>c9c1103af2551b64681c024a972e2358</guid>
+    <fileName>Assets/Scripts/Bullet.cs</fileName>
+    <timeStamp>2022-09-15T18:37:41.0282544+02:00</timeStamp>
+    <typeFullName>
+      <string>Bullet</string>
+    </typeFullName>
+    <assembly>Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null</assembly>
+  </TypeDate>
+  <TypeDate>
+    <guid>db08735561a38424182823d8d175333b</guid>
+    <fileName>Assets/Scripts/csDestroyEffect.cs</fileName>
+    <timeStamp>2022-09-14T22:38:51.0938357+02:00</timeStamp>
+    <typeFullName>
+      <string>csDestroyEffect</string>
+    </typeFullName>
+    <assembly>Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null</assembly>
+  </TypeDate>
+  <TypeDate>
+    <guid>c3d497b301dccf8488385f44799d7e68</guid>
+    <fileName>Assets/Scripts/DroneGun.cs</fileName>
+    <timeStamp>2022-09-15T21:15:00.7583467+02:00</timeStamp>
+    <typeFullName>
+      <string>DroneGun</string>
+    </typeFullName>
+    <assembly>Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null</assembly>
+  </TypeDate>
+  <TypeDate>
+    <guid>875e1b58ef5bdb84a976cfbe22884d13</guid>
+    <fileName>Assets/Scripts/DroneMovement.cs</fileName>
+    <timeStamp>2022-09-15T22:03:31.4424269+02:00</timeStamp>
+    <typeFullName>
+      <string>DroneMovement</string>
+    </typeFullName>
+    <assembly>Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null</assembly>
+  </TypeDate>
+  <TypeDate>
+    <guid>9471edcc1d8c5e7458a7ebf4231b095a</guid>
+    <fileName>Assets/Scripts/Enemy.cs</fileName>
+    <timeStamp>2022-09-15T23:56:55.6917379+02:00</timeStamp>
+    <typeFullName>
+      <string>Enemy</string>
+    </typeFullName>
+    <assembly>Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null</assembly>
+  </TypeDate>
+  <TypeDate>
+    <guid>439480656f3580e45a315f85ddd674a8</guid>
+    <fileName>Assets/Scripts/FollowCam.cs</fileName>
+    <timeStamp>2022-09-15T19:58:11.0602583+02:00</timeStamp>
+    <typeFullName>
+      <string>FollowCam</string>
+    </typeFullName>
+    <assembly>Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null</assembly>
+  </TypeDate>
+  <TypeDate>
+    <guid>e65a033d5895be446ba17b4eb3cce0bd</guid>
+    <fileName>Assets/Scripts/GameManager.cs</fileName>
+    <timeStamp>2022-09-15T19:59:59.1592593+02:00</timeStamp>
+    <typeFullName>
+      <string>GameManager</string>
+    </typeFullName>
+    <assembly>Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null</assembly>
+  </TypeDate>
+  <TypeDate>
+    <guid>c5f621cfa7d3b5a4181f4405e34ad059</guid>
+    <fileName>Assets/Scripts/Items.cs</fileName>
+    <timeStamp>2022-09-15T22:26:29.1192544+02:00</timeStamp>
+    <typeFullName>
+      <string>Items</string>
+    </typeFullName>
+    <assembly>Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null</assembly>
+  </TypeDate>
+  <TypeDate>
+    <guid>e071f61ee62c05240ad464a4f8bb0912</guid>
+    <fileName>Assets/Scripts/StageController.cs</fileName>
+    <timeStamp>2022-09-16T00:04:25.4118813+02:00</timeStamp>
+    <typeFullName>
+      <string>StageController</string>
+    </typeFullName>
+    <assembly>Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null</assembly>
+  </TypeDate>
+  <TypeDate>
+    <guid>aec47c28c7c72c944b06b8af6ec419bb</guid>
+    <fileName>Assets/Scripts/StartGame.cs</fileName>
+    <timeStamp>2022-09-15T19:52:10.1752636+02:00</timeStamp>
+    <typeFullName>
+      <string>StartGame</string>
+    </typeFullName>
+    <assembly>Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null</assembly>
+  </TypeDate>
+  <TypeDate>
+    <guid>8ddc586a1b373fc4a8d300e0ef0037f6</guid>
+    <fileName>Assets/Scripts/Timer.cs</fileName>
+    <timeStamp>2022-09-15T23:48:49.2748384+02:00</timeStamp>
+    <typeFullName>
+      <string>Timer</string>
+    </typeFullName>
+    <assembly>Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null</assembly>
+  </TypeDate>
+  <TypeDate>
+    <guid>842f43ac94b4b4f72ac0898650ddcc44</guid>
+    <fileName>Assets/Cleaner/Editor/AssetCollector.cs</fileName>
+    <timeStamp>2022-04-06T18:55:12+02:00</timeStamp>
+    <typeFullName>
+      <string>UnitySweeper.AssetCollector</string>
+    </typeFullName>
+    <assembly>Assembly-CSharp-Editor, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null</assembly>
+  </TypeDate>
+  <TypeDate>
+    <guid>805140a4856714e288ea84985d3023df</guid>
+    <fileName>Assets/Cleaner/Editor/AssetReferenceCollection.cs</fileName>
+    <timeStamp>2022-04-06T18:55:12+02:00</timeStamp>
+    <typeFullName>
+      <string>UnitySweeper.AssetReferenceCollection</string>
+    </typeFullName>
+    <assembly>Assembly-CSharp-Editor, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null</assembly>
+  </TypeDate>
+  <TypeDate>
+    <guid>202c278a17939b24c8b79c0ee1f94d8f</guid>
+    <fileName>Assets/Cleaner/Editor/ClassReferenceCollection.cs</fileName>
+    <timeStamp>2022-04-06T18:55:12+02:00</timeStamp>
+    <typeFullName>
+      <string>UnitySweeper.ClassReferenceCollection</string>
+    </typeFullName>
+    <assembly>Assembly-CSharp-Editor, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null</assembly>
+  </TypeDate>
+  <TypeDate>
+    <guid>0d05386265df34bac8d0b6df44aa494c</guid>
+    <fileName>Assets/Cleaner/Editor/CollectionData.cs</fileName>
+    <timeStamp>2022-04-06T18:55:12+02:00</timeStamp>
+    <typeFullName>
+      <string>UnitySweeper.CollectionData</string>
+      <string>UnitySweeper.TypeDate</string>
+      <string>UnitySweeper.IReferenceCollection</string>
+    </typeFullName>
+    <assembly>Assembly-CSharp-Editor, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null</assembly>
+  </TypeDate>
+  <TypeDate>
+    <guid>74eec3bfba0594259ac2843353c082a3</guid>
+    <fileName>Assets/Cleaner/Editor/FindUnusedAssetsWindow.cs</fileName>
+    <timeStamp>2022-04-06T18:55:12+02:00</timeStamp>
+    <typeFullName>
+      <string>UnitySweeper.FindUnusedAssetsWindow</string>
+    </typeFullName>
+    <assembly>Assembly-CSharp-Editor, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null</assembly>
+  </TypeDate>
+  <TypeDate>
+    <guid>2c4f01a79a77a45a9a84004cc2b78098</guid>
+    <fileName>Assets/Cleaner/Editor/ShaderReferenceCollection.cs</fileName>
+    <timeStamp>2022-04-06T18:55:12+02:00</timeStamp>
+    <typeFullName>
+      <string>UnitySweeper.ShaderReferenceCollection</string>
+    </typeFullName>
+    <assembly>Assembly-CSharp-Editor, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null</assembly>
+  </TypeDate>
+  <TypeDate>
+    <guid>32f6dbf2a977752468cebfd7012b8e95</guid>
+    <fileName>Assets/Resources/48 Particle Effect Pack/Script/csMouseOrbit.cs</fileName>
+    <timeStamp>2021-12-15T07:30:15+01:00</timeStamp>
+    <typeFullName>
+      <string>csMouseOrbit</string>
+    </typeFullName>
+    <assembly>Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null</assembly>
+  </TypeDate>
+  <TypeDate>
+    <guid>59b62015c442b5d4aa2e61a0db5552f8</guid>
+    <fileName>Assets/Resources/48 Particle Effect Pack/Script/csParticleEffectPackLightControl.cs</fileName>
+    <timeStamp>2021-12-15T07:30:21+01:00</timeStamp>
+    <typeFullName>
+      <string>csParticleEffectPackLightControl</string>
+    </typeFullName>
+    <assembly>Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null</assembly>
+  </TypeDate>
+  <TypeDate>
+    <guid>11d497e14c8a38f49ac502a303de982d</guid>
+    <fileName>Assets/Resources/48 Particle Effect Pack/Script/csParticleMove.cs</fileName>
+    <timeStamp>2021-12-15T07:30:07+01:00</timeStamp>
+    <typeFullName>
+      <string>csParticleMove</string>
+    </typeFullName>
+    <assembly>Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null</assembly>
+  </TypeDate>
+  <TypeDate>
+    <guid>6a9d48797093cef449e58781f1637ed3</guid>
+    <fileName>Assets/Resources/48 Particle Effect Pack/Script/csShowAllEffect.cs</fileName>
+    <timeStamp>2022-09-14T20:56:00.9363689+02:00</timeStamp>
+    <typeFullName>
+      <string>csShowAllEffect</string>
+    </typeFullName>
+    <assembly>Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null</assembly>
+  </TypeDate>
+  <TypeDate>
+    <guid>a95e0a044abfc473394c6c61eb343e4a</guid>
+    <fileName>Assets/Resources/Unity UI Samples/Scripts/ActiveStateToggler.cs</fileName>
+    <timeStamp>2021-03-22T18:52:27+01:00</timeStamp>
+    <typeFullName>
+      <string>ActiveStateToggler</string>
+    </typeFullName>
+    <assembly>Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null</assembly>
+  </TypeDate>
+  <TypeDate>
+    <guid>7696221f0cbbc764498b26fbbf4228af</guid>
+    <fileName>Assets/Resources/Unity UI Samples/Scripts/ApplicationManager.cs</fileName>
+    <timeStamp>2021-03-22T18:52:20+01:00</timeStamp>
+    <typeFullName>
+      <string>ApplicationManager</string>
+    </typeFullName>
+    <assembly>Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null</assembly>
+  </TypeDate>
+  <TypeDate>
+    <guid>71f437cfa250a7d4a9cb2760386ed379</guid>
+    <fileName>Assets/Resources/Unity UI Samples/Scripts/ChangeColor.cs</fileName>
+    <timeStamp>2021-03-22T18:52:19+01:00</timeStamp>
+    <typeFullName>
+      <string>ChangeColor</string>
+    </typeFullName>
+    <assembly>Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null</assembly>
+  </TypeDate>
+  <TypeDate>
+    <guid>16adfeb90f2004348b7dfad7eb9ae316</guid>
+    <fileName>Assets/Resources/Unity UI Samples/Scripts/DragMe.cs</fileName>
+    <timeStamp>2021-03-22T18:52:09+01:00</timeStamp>
+    <typeFullName>
+      <string>DragMe</string>
+    </typeFullName>
+    <assembly>Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null</assembly>
+  </TypeDate>
+  <TypeDate>
+    <guid>b895a589a253443a9ac85bafa7402a65</guid>
+    <fileName>Assets/Resources/Unity UI Samples/Scripts/DragPanel.cs</fileName>
+    <timeStamp>2021-03-22T18:52:29+01:00</timeStamp>
+    <typeFullName>
+      <string>DragPanel</string>
+    </typeFullName>
+    <assembly>Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null</assembly>
+  </TypeDate>
+  <TypeDate>
+    <guid>266dee177694435468095e35de5218cc</guid>
+    <fileName>Assets/Resources/Unity UI Samples/Scripts/DropMe.cs</fileName>
+    <timeStamp>2021-03-22T18:52:11+01:00</timeStamp>
+    <typeFullName>
+      <string>DropMe</string>
+    </typeFullName>
+    <assembly>Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null</assembly>
+  </TypeDate>
+  <TypeDate>
+    <guid>b8960321e10f80b4c844cd91bf1ea437</guid>
+    <fileName>Assets/Resources/Unity UI Samples/Scripts/PanelManager.cs</fileName>
+    <timeStamp>2021-03-22T18:52:29+01:00</timeStamp>
+    <typeFullName>
+      <string>PanelManager</string>
+    </typeFullName>
+    <assembly>Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null</assembly>
+  </TypeDate>
+  <TypeDate>
+    <guid>bdf784713333a4b24860228711510eac</guid>
+    <fileName>Assets/Resources/Unity UI Samples/Scripts/ResizePanel.cs</fileName>
+    <timeStamp>2021-03-22T18:52:30+01:00</timeStamp>
+    <typeFullName>
+      <string>ResizePanel</string>
+    </typeFullName>
+    <assembly>Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null</assembly>
+  </TypeDate>
+  <TypeDate>
+    <guid>1f55b68dc282796488e1181ab0602967</guid>
+    <fileName>Assets/Resources/Unity UI Samples/Scripts/ScrollDetailTexture.cs</fileName>
+    <timeStamp>2021-03-22T18:52:10+01:00</timeStamp>
+    <typeFullName>
+      <string>ScrollDetailTexture</string>
+    </typeFullName>
+    <assembly>Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null</assembly>
+  </TypeDate>
+  <TypeDate>
+    <guid>acd5fac7403fe184b870fd9b8d0fa262</guid>
+    <fileName>Assets/Resources/Unity UI Samples/Scripts/ShowSliderValue.cs</fileName>
+    <timeStamp>2021-03-22T18:52:28+01:00</timeStamp>
+    <typeFullName>
+      <string>ShowSliderValue</string>
+    </typeFullName>
+    <assembly>Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null</assembly>
+  </TypeDate>
+  <TypeDate>
+    <guid>c5b01eb497714c1449cb2df46eb5ac6f</guid>
+    <fileName>Assets/Resources/Unity UI Samples/Scripts/TiltWindow.cs</fileName>
+    <timeStamp>2021-03-22T18:52:31+01:00</timeStamp>
+    <typeFullName>
+      <string>TiltWindow</string>
+    </typeFullName>
+    <assembly>Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null</assembly>
+  </TypeDate>
+  <TypeDate>
+    <guid>5bd2d7e7ec0dfb84ca2512e8e4c036d8</guid>
+    <fileName>Assets/Resources/ProfessionalAssets/DronePack/Editor/PA_DroneAxisInputEditor.cs</fileName>
+    <timeStamp>2019-11-11T04:23:20+01:00</timeStamp>
+    <typeFullName>
+      <string>PA_DronePackEditor.PA_DroneAxisInputEditor</string>
+    </typeFullName>
+    <assembly>Assembly-CSharp-Editor, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null</assembly>
+  </TypeDate>
+  <TypeDate>
+    <guid>0e60a5390c4ebd24eb8ce8dd0f9d2e66</guid>
+    <fileName>Assets/Resources/ProfessionalAssets/DronePack/Editor/PA_DroneCameraEditor.cs</fileName>
+    <timeStamp>2019-11-11T04:17:37+01:00</timeStamp>
+    <typeFullName>
+      <string>PA_DronePackEditor.PA_DroneCameraEditor</string>
+    </typeFullName>
+    <assembly>Assembly-CSharp-Editor, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null</assembly>
+  </TypeDate>
+  <TypeDate>
+    <guid>b9f08e3ce90905c459f1f7a8d606dd19</guid>
+    <fileName>Assets/Resources/ProfessionalAssets/DronePack/Editor/PA_DroneControllerEditor.cs</fileName>
+    <timeStamp>2019-11-11T04:26:50+01:00</timeStamp>
+    <typeFullName>
+      <string>PA_DronePackEditor.PA_DroneControllerEditor</string>
+    </typeFullName>
+    <assembly>Assembly-CSharp-Editor, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null</assembly>
+  </TypeDate>
+  <TypeDate>
+    <guid>405453f184b5ba647a1216a741da6711</guid>
+    <fileName>Assets/Resources/ProfessionalAssets/DronePack/Scripts/CameraTeleportEffect.cs</fileName>
+    <timeStamp>2019-11-11T04:21:03+01:00</timeStamp>
+    <typeFullName>
+      <string>PA_DronePack.CameraTeleportEffect</string>
+    </typeFullName>
+    <assembly>Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null</assembly>
+  </TypeDate>
+  <TypeDate>
+    <guid>ac8329b690600964da2607a49e176817</guid>
+    <fileName>Assets/Resources/ProfessionalAssets/DronePack/Scripts/ColliderProxy.cs</fileName>
+    <timeStamp>2019-11-11T04:26:39+01:00</timeStamp>
+    <typeFullName>
+      <string>PhysicsPlayground.ColliderProxy</string>
+    </typeFullName>
+    <assembly>Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null</assembly>
+  </TypeDate>
+  <TypeDate>
+    <guid>dde1ad669b18a454199ef7b292358bc8</guid>
+    <fileName>Assets/Resources/ProfessionalAssets/DronePack/Scripts/DroneDistanceLimit.cs</fileName>
+    <timeStamp>2019-11-11T04:29:08+01:00</timeStamp>
+    <typeFullName>
+      <string>PA_DronePack.DroneDistanceLimit</string>
+    </typeFullName>
+    <assembly>Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null</assembly>
+  </TypeDate>
+  <TypeDate>
+    <guid>64e24e201a5673849bde75c6abe2a305</guid>
+    <fileName>Assets/Resources/ProfessionalAssets/DronePack/Scripts/DroneSelection.cs</fileName>
+    <timeStamp>2019-11-11T04:23:56+01:00</timeStamp>
+    <typeFullName>
+      <string>PocketRocket.DroneSelection</string>
+      <string>PocketRocket.DroneSelection+SelectableDrone</string>
+    </typeFullName>
+    <assembly>Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null</assembly>
+  </TypeDate>
+  <TypeDate>
+    <guid>371a067b1a66b3a4fafd5128d5a428ff</guid>
+    <fileName>Assets/Resources/ProfessionalAssets/DronePack/Scripts/EnviromentLighting.cs</fileName>
+    <timeStamp>2019-11-11T04:20:59+01:00</timeStamp>
+    <typeFullName>
+      <string>PA_DronePack.EnviromentLighting</string>
+    </typeFullName>
+    <assembly>Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null</assembly>
+  </TypeDate>
+  <TypeDate>
+    <guid>943deb7607c5b6945b3fd50f164dee66</guid>
+    <fileName>Assets/Resources/ProfessionalAssets/DronePack/Scripts/LevelManager.cs</fileName>
+    <timeStamp>2019-11-11T04:25:41+01:00</timeStamp>
+    <typeFullName>
+      <string>PA_DronePack.LevelManager</string>
+    </typeFullName>
+    <assembly>Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null</assembly>
+  </TypeDate>
+  <TypeDate>
+    <guid>29f00a2bb2717334bb83f6b12edb6d73</guid>
+    <fileName>Assets/Resources/ProfessionalAssets/DronePack/Scripts/LookAt.cs</fileName>
+    <timeStamp>2019-11-11T04:20:17+01:00</timeStamp>
+    <typeFullName>
+      <string>PA_DronePack.LookAt</string>
+    </typeFullName>
+    <assembly>Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null</assembly>
+  </TypeDate>
+  <TypeDate>
+    <guid>7d5b4c7bf6afca648aece075f21efa2d</guid>
+    <fileName>Assets/Resources/ProfessionalAssets/DronePack/Scripts/NightLights.cs</fileName>
+    <timeStamp>2019-11-11T04:24:47+01:00</timeStamp>
+    <typeFullName>
+      <string>PA_DronePack.NightLights</string>
+    </typeFullName>
+    <assembly>Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null</assembly>
+  </TypeDate>
+  <TypeDate>
+    <guid>4c499fb6cd1ea1649b472fcc8911124b</guid>
+    <fileName>Assets/Resources/ProfessionalAssets/DronePack/Scripts/PAVR_3DJoystick.cs</fileName>
+    <timeStamp>2019-11-11T04:21:15+01:00</timeStamp>
+    <typeFullName>
+      <string>PA_DronePack.PAVR_3DJoystick</string>
+      <string>PA_DronePack.PAVR_3DJoystick+PA_ValueEvent</string>
+    </typeFullName>
+    <assembly>Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null</assembly>
+  </TypeDate>
+  <TypeDate>
+    <guid>9a4a645aa9708c24faf2fa8a77b36307</guid>
+    <fileName>Assets/Resources/ProfessionalAssets/DronePack/Scripts/PAVR_DroneRemote.cs</fileName>
+    <timeStamp>2019-11-11T04:25:50+01:00</timeStamp>
+    <typeFullName>
+      <string>PA_DronePack.PAVR_DroneRemote</string>
+    </typeFullName>
+    <assembly>Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null</assembly>
+  </TypeDate>
+  <TypeDate>
+    <guid>1adcff180b847b04f901beaf979a2931</guid>
+    <fileName>Assets/Resources/ProfessionalAssets/DronePack/Scripts/PA_DroneAxisInput.cs</fileName>
+    <timeStamp>2019-11-11T04:19:57+01:00</timeStamp>
+    <typeFullName>
+      <string>PA_DronePack.PA_DroneAxisInput</string>
+    </typeFullName>
+    <assembly>Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null</assembly>
+  </TypeDate>
+  <TypeDate>
+    <guid>ddead8d18bb044b44951720ea8eefa89</guid>
+    <fileName>Assets/Resources/ProfessionalAssets/DronePack/Scripts/PA_DroneCamera.cs</fileName>
+    <timeStamp>2019-11-11T04:29:08+01:00</timeStamp>
+    <typeFullName>
+      <string>PA_DronePack.PA_DroneCamera</string>
+    </typeFullName>
+    <assembly>Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null</assembly>
+  </TypeDate>
+  <TypeDate>
+    <guid>56627653cbab45044a4e9ec69d14bf44</guid>
+    <fileName>Assets/Resources/ProfessionalAssets/DronePack/Scripts/PA_DroneController.cs</fileName>
+    <timeStamp>2019-11-11T04:21:59+01:00</timeStamp>
+    <typeFullName>
+      <string>PA_DronePack.PA_DroneController</string>
+    </typeFullName>
+    <assembly>Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null</assembly>
+  </TypeDate>
+  <TypeDate>
+    <guid>6408444044907bf41a940503cb11b55d</guid>
+    <fileName>Assets/Resources/ProfessionalAssets/DronePack/Scripts/PA_ObjectID.cs</fileName>
+    <timeStamp>2019-11-11T04:23:56+01:00</timeStamp>
+    <typeFullName>
+      <string>PA_DronePack.PA_ObjectID</string>
+    </typeFullName>
+    <assembly>Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null</assembly>
+  </TypeDate>
+  <TypeDate>
+    <guid>97ab577ea1c1c7b438b95d798f68aea0</guid>
+    <fileName>Assets/Resources/ProfessionalAssets/DronePack/Scripts/ProximityCannon.cs</fileName>
+    <timeStamp>2019-11-11T04:25:44+01:00</timeStamp>
+    <typeFullName>
+      <string>PA_DronePack.ProximityCannon</string>
+    </typeFullName>
+    <assembly>Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null</assembly>
+  </TypeDate>
+  <TypeDate>
+    <guid>ce3ba5108e7dbe3458d58a48a22b6e85</guid>
+    <fileName>Assets/Resources/ProfessionalAssets/DronePack/Scripts/SoccerGame.cs</fileName>
+    <timeStamp>2019-11-11T04:28:53+01:00</timeStamp>
+    <typeFullName>
+      <string>PhysicsPlayground.SoccerGame</string>
+    </typeFullName>
+    <assembly>Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null</assembly>
+  </TypeDate>
+  <TypeDate>
+    <guid>583a5da1f52206843b59cd65c1b976ab</guid>
+    <fileName>Assets/Resources/ProfessionalAssets/DronePack/Scripts/Turbine.cs</fileName>
+    <timeStamp>2019-11-11T04:22:41+01:00</timeStamp>
+    <typeFullName>
+      <string>PhysicsPlayground.Turbine</string>
+    </typeFullName>
+    <assembly>Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null</assembly>
+  </TypeDate>
+  <TypeDate>
+    <guid>738f997139186894c9030c33443de9bc</guid>
+    <fileName>Assets/Resources/ProfessionalAssets/DronePack/Scripts/Turnable.cs</fileName>
+    <timeStamp>2019-11-11T04:24:22+01:00</timeStamp>
+    <typeFullName>
+      <string>Turnable</string>
+    </typeFullName>
+    <assembly>Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null</assembly>
+  </TypeDate>
+  <TypeDate>
+    <guid>757e86dbf35480a40925445d38645636</guid>
+    <fileName>Assets/Resources/ProfessionalAssets/DronePack/Scripts/WebGLHideMouse.cs</fileName>
+    <timeStamp>2019-11-11T04:24:23+01:00</timeStamp>
+    <typeFullName>
+      <string>PA_DronePack.WebGLHideMouse</string>
+    </typeFullName>
+    <assembly>Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null</assembly>
+  </TypeDate>
+  <TypeDate>
+    <guid>7bd997d62e514164cbed277ee56f4286</guid>
+    <fileName>Assets/Resources/ProfessionalAssets/UIPack/Scripts/PAUI_Joystick.cs</fileName>
+    <timeStamp>2019-11-11T04:24:47+01:00</timeStamp>
+    <typeFullName>
+      <string>PAUI_Joystick</string>
+      <string>PAUI_Joystick+PA_ValueEvent</string>
+      <string>PAUI_Joystick+PA_Vector2Event</string>
+      <string>PAUI_Joystick+PA_StandardEvent</string>
+    </typeFullName>
+    <assembly>Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null</assembly>
+  </TypeDate>
+</ArrayOfTypeDate>

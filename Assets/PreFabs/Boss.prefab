@@ -113,7 +113,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   enemyHP: 1000
-  enemyExplosion: {fileID: 100000, guid: f881607407b15cc46b24d6bda799037a, type: 3}
+  enemyExplosion: {fileID: 100000, guid: 30c3e2fc197b14741bf55f1a2c3432c5, type: 3}
 --- !u!108 &7607205315739284348
 Light:
   m_ObjectHideFlags: 0
@@ -126,8 +126,8 @@ Light:
   m_Type: 2
   m_Shape: 0
   m_Color: {r: 0, g: 0.8980392, b: 0.08854338, a: 1}
-  m_Intensity: 70
-  m_Range: 4
+  m_Intensity: 20
+  m_Range: 400
   m_SpotAngle: 30
   m_InnerSpotAngle: 21.80208
   m_CookieSize: 10

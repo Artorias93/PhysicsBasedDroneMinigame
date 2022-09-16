@@ -7,6 +7,7 @@ public class Bullet : MonoBehaviour
     [SerializeField] private float bulletForce;
     [SerializeField] private GameObject bulletExplosion;
     [SerializeField] private float bulletDmg;
+    [SerializeField] private float bulletLifetime;
 
     #region PROPERTIES
 
@@ -20,13 +21,9 @@ public class Bullet : MonoBehaviour
     private void Awake()
     {
         gameObject.GetComponent<Rigidbody>().AddRelativeForce(Vector3.forward * bulletForce);
-        Destroy(gameObject, 3f);
+        Destroy(gameObject, bulletLifetime);
     }
 
-    private void FixedUpdate()
-    {
-
-    }
     private void OnTriggerExit(Collider other)
     {
         gameObject.GetComponent<Collider>().isTrigger = false;
@@ -36,7 +33,6 @@ public class Bullet : MonoBehaviour
     {
         if (!collision.gameObject.CompareTag("Bullet"))
         {
-            print("MI HA COLPITO, SONO " + " " + collision.transform.name);
             Instantiate(bulletExplosion, transform.position, transform.rotation);
             Destroy(gameObject);
         }

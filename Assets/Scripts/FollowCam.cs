@@ -22,6 +22,5 @@ public class FollowCam : MonoBehaviour
         // compute rotation
         if (lookAt) transform.LookAt(tDrone);
         else transform.rotation = tDrone.rotation;
-
     }
 }
