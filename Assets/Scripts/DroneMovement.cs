@@ -48,13 +48,13 @@ public class DroneMovement : MonoBehaviour
         SidewaysMovement();
         DroneAudio();
 
-        rbDrone.AddRelativeForce(Vector3.up * idleUpForce, ForceMode.Force);                                 //DownTop Force
+        rbDrone.AddRelativeForce(Vector3.up * idleUpForce, ForceMode.Force);                                 //BottomUp Force
         rbDrone.rotation = Quaternion.Euler(new Vector3(tiltAmountFwd, currentYRot, tiltAmountSdw));         //Tilt and Rotate the Drone
     }
 
     void VerticalMovement() //Handle the Vertical Movement of the Drone
     {
-        if (absVert > 0.2f || absHoriz > 0.2f)          //Set DownTop Force while Tilting
+        if (absVert > 0.2f || absHoriz > 0.2f)          //Set BottomUp Force while Tilting
         {
             if (!Input.GetKey(KeyCode.W) && !Input.GetKey(KeyCode.S))
             {
@@ -78,7 +78,7 @@ public class DroneMovement : MonoBehaviour
                 else idleUpForce = downForce * 1.5f;
             }
         }
-        else                                            //Set DownTop Force while NOT Tilting
+        else                                            //Set BottomUp Force while NOT Tilting
         {
             if (Input.GetKey(KeyCode.W))
             {
@@ -90,7 +90,7 @@ public class DroneMovement : MonoBehaviour
                 if (turbo) idleUpForce = downForce * 2;
                 else idleUpForce = downForce;
             }
-            else if (!Input.GetKey(KeyCode.W) && !Input.GetKey(KeyCode.S)) idleUpForce = 98.1f;             //Set DownTop Force while there's No Movement
+            else if (!Input.GetKey(KeyCode.W) && !Input.GetKey(KeyCode.S)) idleUpForce = 98.1f;             //Set BottomUp Force while there's No Movement
         }
     }
 
